@@ -1,5 +1,7 @@
 ﻿# 🎮 ghostrig
 
+[Versione in italiano](README.it.md)
+
 ## ⚡ Quick Start (Beginner-Friendly Guide)
 
 No prior experience with GitHub or the Windows terminal is required. Choose **Method A** (1-click graphical launcher) or **Method B** (copy-paste terminal commands).
