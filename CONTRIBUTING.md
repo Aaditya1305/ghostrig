@@ -29,6 +29,17 @@ ghostrig --json
 
 The `--demo` mode uses a sample rig, so you can work on reporting and recommendations without specific hardware.
 
+## Running tests
+
+After the development setup, run these commands from the repository root:
+
+```bash
+python -m pip install pytest
+python -m pytest
+```
+
+The tests use the demo profile and run offline. They fail if demo mode tries to scan your hardware.
+
 ## Project layout
 
 - `ghostrig/cli.py` — command-line entry point and options
